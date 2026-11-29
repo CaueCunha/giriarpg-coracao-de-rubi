@@ -1,0 +1,30 @@
+{
+  "_id": "GX5v9GPsGR3LV0DB",
+  "name": "A2 · O Segredo das Minas",
+  "type": "Scene",
+  "folder": "eYVPPzy6pr4lDlgc",
+  "sorting": "a",
+  "sort": 0,
+  "color": "#3f5f7a",
+  "description": "",
+  "flags": {
+    "world": {
+      "cdr": "a2"
+    },
+    "giriarpg-coracao-de-rubi": {
+      "ato": "patamar1"
+    }
+  },
+  "_key": "!folders!GX5v9GPsGR3LV0DB",
+  "_stats": {
+    "coreVersion": "14.366",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.4",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  }
+}

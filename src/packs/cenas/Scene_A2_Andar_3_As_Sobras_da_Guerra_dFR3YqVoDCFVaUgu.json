@@ -1,0 +1,2300 @@
+{
+  "name": "A2 · Andar 3 — As Sobras da Guerra",
+  "width": 2200,
+  "height": 2500,
+  "padding": 0,
+  "backgroundColor": "#3b352e",
+  "grid": {
+    "type": 1,
+    "size": 50,
+    "distance": 1.5,
+    "units": "m",
+    "alpha": 0.15,
+    "color": "#000000",
+    "thickness": 1,
+    "style": "solidLines"
+  },
+  "levels": [
+    {
+      "_id": "iCgV6yRA7TDC5p9H",
+      "name": "Andar 3",
+      "sort": 0,
+      "elevation": {
+        "bottom": 0,
+        "top": 10
+      },
+      "background": {
+        "src": "modules/giriarpg-coracao-de-rubi/assets/aventura2/mapas/andar-3.webp",
+        "tint": "#ffffff",
+        "alphaThreshold": 0,
+        "color": 0
+      },
+      "flags": {},
+      "_key": "!scenes.levels!dFR3YqVoDCFVaUgu.iCgV6yRA7TDC5p9H"
+    }
+  ],
+  "initialLevel": "iCgV6yRA7TDC5p9H",
+  "initial": {
+    "x": 1300,
+    "y": 2050,
+    "scale": 0.6
+  },
+  "environment": {
+    "darknessLevel": 0.7,
+    "darknessLevelLock": false,
+    "globalLight": {
+      "enabled": false
+    }
+  },
+  "tokenVision": true,
+  "fog": {
+    "mode": 1,
+    "reset": null,
+    "colors": {
+      "explored": null,
+      "unexplored": null
+    }
+  },
+  "navigation": false,
+  "walls": [
+    {
+      "_id": "UwfEcv0u1KbSen8J",
+      "c": [
+        1450,
+        100,
+        1700,
+        100
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.UwfEcv0u1KbSen8J"
+    },
+    {
+      "_id": "orqzYLpqpuxpRv97",
+      "c": [
+        1150,
+        150,
+        1450,
+        150
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.orqzYLpqpuxpRv97"
+    },
+    {
+      "_id": "HBTSCobKOHl2JVL0",
+      "c": [
+        1700,
+        150,
+        1750,
+        150
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.HBTSCobKOHl2JVL0"
+    },
+    {
+      "_id": "RVvHrAUIsPPa40hj",
+      "c": [
+        1750,
+        200,
+        1800,
+        200
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.RVvHrAUIsPPa40hj"
+    },
+    {
+      "_id": "xAGIDEFB3hGGgHFO",
+      "c": [
+        1050,
+        250,
+        1150,
+        250
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.xAGIDEFB3hGGgHFO"
+    },
+    {
+      "_id": "WeIhIXmgKXn8tDql",
+      "c": [
+        1800,
+        300,
+        1850,
+        300
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.WeIhIXmgKXn8tDql"
+    },
+    {
+      "_id": "XmBvz6S4f5ANEVIg",
+      "c": [
+        1850,
+        350,
+        1900,
+        350
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.XmBvz6S4f5ANEVIg"
+    },
+    {
+      "_id": "DSpe32Se99NZosZy",
+      "c": [
+        1000,
+        400,
+        1050,
+        400
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.DSpe32Se99NZosZy"
+    },
+    {
+      "_id": "GWmVzV2XWHUB1Tms",
+      "c": [
+        1800,
+        400,
+        1900,
+        400
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.GWmVzV2XWHUB1Tms"
+    },
+    {
+      "_id": "LRZZBkf4E4gJVmwd",
+      "c": [
+        1000,
+        450,
+        1200,
+        450
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.LRZZBkf4E4gJVmwd"
+    },
+    {
+      "_id": "x5kTKi1o8547HrTx",
+      "c": [
+        100,
+        500,
+        500,
+        500
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.x5kTKi1o8547HrTx"
+    },
+    {
+      "_id": "LeluRfzJcsvdpPX8",
+      "c": [
+        1200,
+        500,
+        1300,
+        500
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.LeluRfzJcsvdpPX8"
+    },
+    {
+      "_id": "gzxZAJb41sMf9oR0",
+      "c": [
+        1750,
+        500,
+        1800,
+        500
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.gzxZAJb41sMf9oR0"
+    },
+    {
+      "_id": "ukF6IEnDXuJZGNEk",
+      "c": [
+        1300,
+        550,
+        1400,
+        550
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.ukF6IEnDXuJZGNEk"
+    },
+    {
+      "_id": "9V2ml7T7DY9Hcax4",
+      "c": [
+        1400,
+        600,
+        1500,
+        600
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 1,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.9V2ml7T7DY9Hcax4"
+    },
+    {
+      "_id": "JZm0ZIATN9hgcGiD",
+      "c": [
+        1650,
+        600,
+        1750,
+        600
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.JZm0ZIATN9hgcGiD"
+    },
+    {
+      "_id": "4WHOG3mDrddtjeiy",
+      "c": [
+        1500,
+        650,
+        1650,
+        650
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.4WHOG3mDrddtjeiy"
+    },
+    {
+      "_id": "K9V0WYCAhtgdnWjC",
+      "c": [
+        100,
+        900,
+        200,
+        900
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.K9V0WYCAhtgdnWjC"
+    },
+    {
+      "_id": "CGIHf49IydzlzeHi",
+      "c": [
+        200,
+        900,
+        300,
+        900
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 1,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.CGIHf49IydzlzeHi"
+    },
+    {
+      "_id": "f2aXOQMeaNbD3Wty",
+      "c": [
+        300,
+        900,
+        500,
+        900
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.f2aXOQMeaNbD3Wty"
+    },
+    {
+      "_id": "nTg7zt5PMStxcVIT",
+      "c": [
+        1200,
+        900,
+        1400,
+        900
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.nTg7zt5PMStxcVIT"
+    },
+    {
+      "_id": "p4l0D6DjWLgysHwj",
+      "c": [
+        1400,
+        900,
+        1500,
+        900
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 1,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.p4l0D6DjWLgysHwj"
+    },
+    {
+      "_id": "bWYR7ZBHtN3QGgeM",
+      "c": [
+        300,
+        1000,
+        500,
+        1000
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.bWYR7ZBHtN3QGgeM"
+    },
+    {
+      "_id": "q6Y5Cjbgg1lOArQq",
+      "c": [
+        1800,
+        1000,
+        2100,
+        1000
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.q6Y5Cjbgg1lOArQq"
+    },
+    {
+      "_id": "ZdbI8qxeJIMury6P",
+      "c": [
+        200,
+        1100,
+        400,
+        1100
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.ZdbI8qxeJIMury6P"
+    },
+    {
+      "_id": "gBvbUeZpyNtj2ouE",
+      "c": [
+        500,
+        1100,
+        600,
+        1100
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.gBvbUeZpyNtj2ouE"
+    },
+    {
+      "_id": "mZVBPeU6nf64ffs1",
+      "c": [
+        600,
+        1300,
+        700,
+        1300
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.mZVBPeU6nf64ffs1"
+    },
+    {
+      "_id": "2xMMNfgk0m1WM7gO",
+      "c": [
+        1800,
+        1300,
+        1900,
+        1300
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.2xMMNfgk0m1WM7gO"
+    },
+    {
+      "_id": "MB4vrKO9tfhnCtXG",
+      "c": [
+        1900,
+        1300,
+        2000,
+        1300
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 1,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.MB4vrKO9tfhnCtXG"
+    },
+    {
+      "_id": "iwbpSij39FrtOAfS",
+      "c": [
+        2000,
+        1300,
+        2100,
+        1300
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.iwbpSij39FrtOAfS"
+    },
+    {
+      "_id": "630KlllNIv73vqJr",
+      "c": [
+        400,
+        1400,
+        600,
+        1400
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.630KlllNIv73vqJr"
+    },
+    {
+      "_id": "clL1AHAMoJDmeXZP",
+      "c": [
+        1200,
+        1400,
+        1300,
+        1400
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 1,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.clL1AHAMoJDmeXZP"
+    },
+    {
+      "_id": "Ks5BndObLXIHnUVX",
+      "c": [
+        1300,
+        1400,
+        1500,
+        1400
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.Ks5BndObLXIHnUVX"
+    },
+    {
+      "_id": "gk9W7YRRLog3B8KS",
+      "c": [
+        100,
+        1500,
+        600,
+        1500
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.gk9W7YRRLog3B8KS"
+    },
+    {
+      "_id": "wjnupNvEtdd6Wueg",
+      "c": [
+        1700,
+        1500,
+        1900,
+        1500
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.wjnupNvEtdd6Wueg"
+    },
+    {
+      "_id": "QTmdwviFFc8MBAZl",
+      "c": [
+        1900,
+        1500,
+        2000,
+        1500
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 1,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.QTmdwviFFc8MBAZl"
+    },
+    {
+      "_id": "WLvrVXc02VggXw62",
+      "c": [
+        2000,
+        1500,
+        2100,
+        1500
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.WLvrVXc02VggXw62"
+    },
+    {
+      "_id": "li5VM368J6vzsyiS",
+      "c": [
+        600,
+        1600,
+        700,
+        1600
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 1,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.li5VM368J6vzsyiS"
+    },
+    {
+      "_id": "c1yuoRqQesV19Qd6",
+      "c": [
+        700,
+        1600,
+        1000,
+        1600
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.c1yuoRqQesV19Qd6"
+    },
+    {
+      "_id": "0Cu0hPf6BWDmrN4B",
+      "c": [
+        1000,
+        1800,
+        1100,
+        1800
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.0Cu0hPf6BWDmrN4B"
+    },
+    {
+      "_id": "Ocp98r6CmvvdmhIb",
+      "c": [
+        1600,
+        1900,
+        1700,
+        1900
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.Ocp98r6CmvvdmhIb"
+    },
+    {
+      "_id": "RzqQJPBLI2ggpoSu",
+      "c": [
+        600,
+        2000,
+        1000,
+        2000
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.RzqQJPBLI2ggpoSu"
+    },
+    {
+      "_id": "YOZnEEIbtVDDY89F",
+      "c": [
+        1000,
+        2000,
+        1100,
+        2000
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 1,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.YOZnEEIbtVDDY89F"
+    },
+    {
+      "_id": "DjkO1PrOoxfXepVh",
+      "c": [
+        1100,
+        2000,
+        1200,
+        2000
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.DjkO1PrOoxfXepVh"
+    },
+    {
+      "_id": "nwg5kYrfHMGfczxQ",
+      "c": [
+        1200,
+        2000,
+        1300,
+        2000
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 1,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.nwg5kYrfHMGfczxQ"
+    },
+    {
+      "_id": "svy3FILVArfTjjvx",
+      "c": [
+        1300,
+        2000,
+        1500,
+        2000
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.svy3FILVArfTjjvx"
+    },
+    {
+      "_id": "t03UoXTce6onLQnW",
+      "c": [
+        100,
+        2100,
+        600,
+        2100
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.t03UoXTce6onLQnW"
+    },
+    {
+      "_id": "KLekhHG2Bk4A157z",
+      "c": [
+        1500,
+        2100,
+        1600,
+        2100
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.KLekhHG2Bk4A157z"
+    },
+    {
+      "_id": "Ib2JaqwWvMIDT8Xw",
+      "c": [
+        1700,
+        2100,
+        2100,
+        2100
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.Ib2JaqwWvMIDT8Xw"
+    },
+    {
+      "_id": "4rWaXkbxlzZZDTYQ",
+      "c": [
+        1000,
+        2200,
+        1200,
+        2200
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.4rWaXkbxlzZZDTYQ"
+    },
+    {
+      "_id": "EShIL7JGj1JQJ9OA",
+      "c": [
+        1400,
+        2200,
+        1700,
+        2200
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.EShIL7JGj1JQJ9OA"
+    },
+    {
+      "_id": "LjX3WqMnc9bERvUL",
+      "c": [
+        1200,
+        2450,
+        1400,
+        2450
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.LjX3WqMnc9bERvUL"
+    },
+    {
+      "_id": "lxAjexQ4iKnjN89j",
+      "c": [
+        100,
+        500,
+        100,
+        900
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.lxAjexQ4iKnjN89j"
+    },
+    {
+      "_id": "nxgKPmDeU3CYM7UE",
+      "c": [
+        100,
+        1500,
+        100,
+        2100
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.nxgKPmDeU3CYM7UE"
+    },
+    {
+      "_id": "5PuIYz47wa0fgnFy",
+      "c": [
+        200,
+        900,
+        200,
+        1100
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.5PuIYz47wa0fgnFy"
+    },
+    {
+      "_id": "MYEG50x5CjWcnW1w",
+      "c": [
+        300,
+        900,
+        300,
+        1000
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.MYEG50x5CjWcnW1w"
+    },
+    {
+      "_id": "MZpwpbnfxY2LlUHU",
+      "c": [
+        400,
+        1100,
+        400,
+        1400
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.MZpwpbnfxY2LlUHU"
+    },
+    {
+      "_id": "mLw0gUr6VbhFPasN",
+      "c": [
+        500,
+        500,
+        500,
+        900
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.mLw0gUr6VbhFPasN"
+    },
+    {
+      "_id": "voyQ6KoDyXpamJfp",
+      "c": [
+        500,
+        1000,
+        500,
+        1100
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.voyQ6KoDyXpamJfp"
+    },
+    {
+      "_id": "Gx8N3qhB4S1cTC3q",
+      "c": [
+        600,
+        1100,
+        600,
+        1300
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.Gx8N3qhB4S1cTC3q"
+    },
+    {
+      "_id": "vH2gqYWcg6YwDYgP",
+      "c": [
+        600,
+        1400,
+        600,
+        1700
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.vH2gqYWcg6YwDYgP"
+    },
+    {
+      "_id": "GcvBRlurTS0mF1xl",
+      "c": [
+        600,
+        1700,
+        600,
+        1800
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 1,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.GcvBRlurTS0mF1xl"
+    },
+    {
+      "_id": "qNPxiDVtOu1LvyzH",
+      "c": [
+        600,
+        1800,
+        600,
+        2100
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.qNPxiDVtOu1LvyzH"
+    },
+    {
+      "_id": "pEcsSRrmvITBvdod",
+      "c": [
+        700,
+        1300,
+        700,
+        1600
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.pEcsSRrmvITBvdod"
+    },
+    {
+      "_id": "Z4RqE2fEeVkcwSJq",
+      "c": [
+        1000,
+        400,
+        1000,
+        450
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.Z4RqE2fEeVkcwSJq"
+    },
+    {
+      "_id": "SCwFUGWAMT7wqMGE",
+      "c": [
+        1000,
+        1600,
+        1000,
+        1850
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.SCwFUGWAMT7wqMGE"
+    },
+    {
+      "_id": "tIgq7qY1OLOEXCno",
+      "c": [
+        1000,
+        1850,
+        1000,
+        1950
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 1,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.tIgq7qY1OLOEXCno"
+    },
+    {
+      "_id": "uiacWuiCqXZFoJ2c",
+      "c": [
+        1000,
+        1950,
+        1000,
+        2200
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.uiacWuiCqXZFoJ2c"
+    },
+    {
+      "_id": "8BWUyoqKIEJTsL5b",
+      "c": [
+        1050,
+        250,
+        1050,
+        400
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.8BWUyoqKIEJTsL5b"
+    },
+    {
+      "_id": "6rgb5RjUcwxkoVFK",
+      "c": [
+        1100,
+        1800,
+        1100,
+        2000
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.6rgb5RjUcwxkoVFK"
+    },
+    {
+      "_id": "rvqbLk93zpsjwMHv",
+      "c": [
+        1150,
+        150,
+        1150,
+        250
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.rvqbLk93zpsjwMHv"
+    },
+    {
+      "_id": "fwd92u2nMlnBNa3I",
+      "c": [
+        1200,
+        450,
+        1200,
+        500
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.fwd92u2nMlnBNa3I"
+    },
+    {
+      "_id": "LKVmXa3sZCPgnUxx",
+      "c": [
+        1200,
+        900,
+        1200,
+        2000
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.LKVmXa3sZCPgnUxx"
+    },
+    {
+      "_id": "kKeHkmSrgRqjDiff",
+      "c": [
+        1200,
+        2200,
+        1200,
+        2450
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.kKeHkmSrgRqjDiff"
+    },
+    {
+      "_id": "ITkleQ4tcHr2ai8u",
+      "c": [
+        1300,
+        500,
+        1300,
+        550
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.ITkleQ4tcHr2ai8u"
+    },
+    {
+      "_id": "0rNqzMvzHRVVr4e8",
+      "c": [
+        1300,
+        1400,
+        1300,
+        2000
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.0rNqzMvzHRVVr4e8"
+    },
+    {
+      "_id": "nEMcTlWUWERvA8oc",
+      "c": [
+        1400,
+        550,
+        1400,
+        900
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.nEMcTlWUWERvA8oc"
+    },
+    {
+      "_id": "H8mOqmEwPaC1jMuW",
+      "c": [
+        1400,
+        2200,
+        1400,
+        2450
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.H8mOqmEwPaC1jMuW"
+    },
+    {
+      "_id": "cMROiktWomSCZMYN",
+      "c": [
+        1450,
+        100,
+        1450,
+        150
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.cMROiktWomSCZMYN"
+    },
+    {
+      "_id": "RdknRzLspJr1l9Xb",
+      "c": [
+        1500,
+        600,
+        1500,
+        1400
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.RdknRzLspJr1l9Xb"
+    },
+    {
+      "_id": "Yu1LvmrLgRlFSQbT",
+      "c": [
+        1500,
+        2000,
+        1500,
+        2100
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.Yu1LvmrLgRlFSQbT"
+    },
+    {
+      "_id": "hlgf4INOXyFm8dxf",
+      "c": [
+        1600,
+        1900,
+        1600,
+        2100
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.hlgf4INOXyFm8dxf"
+    },
+    {
+      "_id": "5dPrXM87EpMk4N1S",
+      "c": [
+        1650,
+        600,
+        1650,
+        650
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.5dPrXM87EpMk4N1S"
+    },
+    {
+      "_id": "2CeyYiEoPxCHyFdb",
+      "c": [
+        1700,
+        100,
+        1700,
+        150
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.2CeyYiEoPxCHyFdb"
+    },
+    {
+      "_id": "uBjfeiehkX8RgMim",
+      "c": [
+        1700,
+        1500,
+        1700,
+        1900
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.uBjfeiehkX8RgMim"
+    },
+    {
+      "_id": "27FpqjNqawDMZhPu",
+      "c": [
+        1700,
+        1900,
+        1700,
+        2000
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 1,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.27FpqjNqawDMZhPu"
+    },
+    {
+      "_id": "kCQultmHJWa2YE8Z",
+      "c": [
+        1700,
+        2000,
+        1700,
+        2200
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.kCQultmHJWa2YE8Z"
+    },
+    {
+      "_id": "PMSJbiP1KDRVH4X3",
+      "c": [
+        1750,
+        150,
+        1750,
+        200
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.PMSJbiP1KDRVH4X3"
+    },
+    {
+      "_id": "SBIYzmxxlcVMdBcw",
+      "c": [
+        1750,
+        500,
+        1750,
+        600
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.SBIYzmxxlcVMdBcw"
+    },
+    {
+      "_id": "67ukjtIGVGN7GSDJ",
+      "c": [
+        1800,
+        200,
+        1800,
+        300
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.67ukjtIGVGN7GSDJ"
+    },
+    {
+      "_id": "XT0THVMj59AiZTyW",
+      "c": [
+        1800,
+        400,
+        1800,
+        500
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.XT0THVMj59AiZTyW"
+    },
+    {
+      "_id": "Vt1CIm0gih5yOE6b",
+      "c": [
+        1800,
+        1000,
+        1800,
+        1300
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.Vt1CIm0gih5yOE6b"
+    },
+    {
+      "_id": "DTZJzJhiQABo2KTE",
+      "c": [
+        1850,
+        300,
+        1850,
+        350
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.DTZJzJhiQABo2KTE"
+    },
+    {
+      "_id": "RbKqY9a0oGTcmLMV",
+      "c": [
+        1900,
+        350,
+        1900,
+        400
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.RbKqY9a0oGTcmLMV"
+    },
+    {
+      "_id": "029x2m4PxKx5LNyv",
+      "c": [
+        1900,
+        1300,
+        1900,
+        1500
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.029x2m4PxKx5LNyv"
+    },
+    {
+      "_id": "0vDFpMPzXl0weY44",
+      "c": [
+        2000,
+        1300,
+        2000,
+        1500
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.0vDFpMPzXl0weY44"
+    },
+    {
+      "_id": "ttptOee1kqq8uqgu",
+      "c": [
+        2100,
+        1000,
+        2100,
+        1300
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.ttptOee1kqq8uqgu"
+    },
+    {
+      "_id": "j2b73OLagM05taHj",
+      "c": [
+        2100,
+        1500,
+        2100,
+        2100
+      ],
+      "light": 20,
+      "move": 20,
+      "sight": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "flags": {},
+      "_key": "!scenes.walls!dFR3YqVoDCFVaUgu.j2b73OLagM05taHj"
+    }
+  ],
+  "lights": [
+    {
+      "_id": "b69eA5GSmkzu0DCY",
+      "x": 246,
+      "y": 1519,
+      "rotation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 6,
+        "bright": 3,
+        "color": "#ffb347",
+        "alpha": 0.4,
+        "angle": 360,
+        "animation": {
+          "type": "torch",
+          "speed": 3,
+          "intensity": 3
+        }
+      },
+      "flags": {},
+      "_key": "!scenes.lights!dFR3YqVoDCFVaUgu.b69eA5GSmkzu0DCY"
+    },
+    {
+      "_id": "CcBNIjESmq4Iz7lU",
+      "x": 471,
+      "y": 1519,
+      "rotation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 6,
+        "bright": 3,
+        "color": "#ffb347",
+        "alpha": 0.4,
+        "angle": 360,
+        "animation": {
+          "type": "torch",
+          "speed": 3,
+          "intensity": 3
+        }
+      },
+      "flags": {},
+      "_key": "!scenes.lights!dFR3YqVoDCFVaUgu.CcBNIjESmq4Iz7lU"
+    },
+    {
+      "_id": "oSw3NJfnn23ur4SB",
+      "x": 131,
+      "y": 1667,
+      "rotation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 6,
+        "bright": 3,
+        "color": "#ffb347",
+        "alpha": 0.4,
+        "angle": 360,
+        "animation": {
+          "type": "torch",
+          "speed": 3,
+          "intensity": 3
+        }
+      },
+      "flags": {},
+      "_key": "!scenes.lights!dFR3YqVoDCFVaUgu.oSw3NJfnn23ur4SB"
+    },
+    {
+      "_id": "u6SqzdZCnTSGd1It",
+      "x": 131,
+      "y": 1936,
+      "rotation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 6,
+        "bright": 3,
+        "color": "#ffb347",
+        "alpha": 0.4,
+        "angle": 360,
+        "animation": {
+          "type": "torch",
+          "speed": 3,
+          "intensity": 3
+        }
+      },
+      "flags": {},
+      "_key": "!scenes.lights!dFR3YqVoDCFVaUgu.u6SqzdZCnTSGd1It"
+    },
+    {
+      "_id": "kIG8hXWYA5TG50hN",
+      "x": 246,
+      "y": 2064,
+      "rotation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 6,
+        "bright": 3,
+        "color": "#ffb347",
+        "alpha": 0.4,
+        "angle": 360,
+        "animation": {
+          "type": "torch",
+          "speed": 3,
+          "intensity": 3
+        }
+      },
+      "flags": {},
+      "_key": "!scenes.lights!dFR3YqVoDCFVaUgu.kIG8hXWYA5TG50hN"
+    },
+    {
+      "_id": "Qufluk3NZBOExJNS",
+      "x": 471,
+      "y": 2064,
+      "rotation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 6,
+        "bright": 3,
+        "color": "#ffb347",
+        "alpha": 0.4,
+        "angle": 360,
+        "animation": {
+          "type": "torch",
+          "speed": 3,
+          "intensity": 3
+        }
+      },
+      "flags": {},
+      "_key": "!scenes.lights!dFR3YqVoDCFVaUgu.Qufluk3NZBOExJNS"
+    },
+    {
+      "_id": "Vwc7A74iGRGOt1WH",
+      "x": 1471,
+      "y": 350,
+      "rotation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 9,
+        "bright": 4.5,
+        "color": "#ff9a4d",
+        "alpha": 0.45,
+        "angle": 360,
+        "animation": {
+          "type": "torch",
+          "speed": 3,
+          "intensity": 3
+        }
+      },
+      "flags": {},
+      "_key": "!scenes.lights!dFR3YqVoDCFVaUgu.Vwc7A74iGRGOt1WH"
+    },
+    {
+      "_id": "jrBEXJpXW9wxw0CX",
+      "x": 1129,
+      "y": 186,
+      "rotation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 4.5,
+        "bright": 1.5,
+        "color": "#ff2a3a",
+        "alpha": 0.5,
+        "angle": 360,
+        "animation": {
+          "type": "pulse",
+          "speed": 3,
+          "intensity": 3
+        }
+      },
+      "flags": {},
+      "_key": "!scenes.lights!dFR3YqVoDCFVaUgu.jrBEXJpXW9wxw0CX"
+    },
+    {
+      "_id": "MryBdG5GDI1FMFfC",
+      "x": 1043,
+      "y": 429,
+      "rotation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 4.5,
+        "bright": 1.5,
+        "color": "#ff2a3a",
+        "alpha": 0.5,
+        "angle": 360,
+        "animation": {
+          "type": "pulse",
+          "speed": 3,
+          "intensity": 3
+        }
+      },
+      "flags": {},
+      "_key": "!scenes.lights!dFR3YqVoDCFVaUgu.MryBdG5GDI1FMFfC"
+    },
+    {
+      "_id": "LPK0jmbGsYymdMTZ",
+      "x": 1171,
+      "y": 500,
+      "rotation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 4.5,
+        "bright": 1.5,
+        "color": "#ff2a3a",
+        "alpha": 0.5,
+        "angle": 360,
+        "animation": {
+          "type": "pulse",
+          "speed": 3,
+          "intensity": 3
+        }
+      },
+      "flags": {},
+      "_key": "!scenes.lights!dFR3YqVoDCFVaUgu.LPK0jmbGsYymdMTZ"
+    },
+    {
+      "_id": "RSRIalh1GVVpwf5b",
+      "x": 1857,
+      "y": 371,
+      "rotation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 4.5,
+        "bright": 1.5,
+        "color": "#ff2a3a",
+        "alpha": 0.5,
+        "angle": 360,
+        "animation": {
+          "type": "pulse",
+          "speed": 3,
+          "intensity": 3
+        }
+      },
+      "flags": {},
+      "_key": "!scenes.lights!dFR3YqVoDCFVaUgu.RSRIalh1GVVpwf5b"
+    },
+    {
+      "_id": "1yPU3C9tOuEVRVSV",
+      "x": 1843,
+      "y": 429,
+      "rotation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 4.5,
+        "bright": 1.5,
+        "color": "#ff2a3a",
+        "alpha": 0.5,
+        "angle": 360,
+        "animation": {
+          "type": "pulse",
+          "speed": 3,
+          "intensity": 3
+        }
+      },
+      "flags": {},
+      "_key": "!scenes.lights!dFR3YqVoDCFVaUgu.1yPU3C9tOuEVRVSV"
+    },
+    {
+      "_id": "P4zIXpmbnP4JUNtZ",
+      "x": 1714,
+      "y": 600,
+      "rotation": 0,
+      "walls": true,
+      "vision": false,
+      "hidden": false,
+      "config": {
+        "dim": 4.5,
+        "bright": 1.5,
+        "color": "#ff2a3a",
+        "alpha": 0.5,
+        "angle": 360,
+        "animation": {
+          "type": "pulse",
+          "speed": 3,
+          "intensity": 3
+        }
+      },
+      "flags": {},
+      "_key": "!scenes.lights!dFR3YqVoDCFVaUgu.P4zIXpmbnP4JUNtZ"
+    }
+  ],
+  "notes": [
+    {
+      "_id": "rmlB03TYgdqV4DVq",
+      "entryId": null,
+      "pageId": null,
+      "x": 1300,
+      "y": 2075,
+      "texture": {
+        "src": "icons/svg/book.svg"
+      },
+      "iconSize": 40,
+      "text": "1 · Corredor de acesso",
+      "fontSize": 32,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {},
+      "_key": "!scenes.notes!dFR3YqVoDCFVaUgu.rmlB03TYgdqV4DVq"
+    },
+    {
+      "_id": "4LjEUcF8MmrEa1SN",
+      "entryId": null,
+      "pageId": null,
+      "x": 1900,
+      "y": 1750,
+      "texture": {
+        "src": "icons/svg/book.svg"
+      },
+      "iconSize": 40,
+      "text": "2 · Laboratório de Tallaka",
+      "fontSize": 32,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {},
+      "_key": "!scenes.notes!dFR3YqVoDCFVaUgu.4LjEUcF8MmrEa1SN"
+    },
+    {
+      "_id": "AQdIBbHsK0uDUl62",
+      "entryId": null,
+      "pageId": null,
+      "x": 1925,
+      "y": 1125,
+      "texture": {
+        "src": "icons/svg/book.svg"
+      },
+      "iconSize": 40,
+      "text": "3 · Despertar do golem (K)",
+      "fontSize": 32,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {},
+      "_key": "!scenes.notes!dFR3YqVoDCFVaUgu.AQdIBbHsK0uDUl62"
+    },
+    {
+      "_id": "bg00OLT4dsyXUqge",
+      "entryId": null,
+      "pageId": null,
+      "x": 1325,
+      "y": 1125,
+      "texture": {
+        "src": "icons/svg/book.svg"
+      },
+      "iconSize": 40,
+      "text": "4 · Desafio de Heredrimm",
+      "fontSize": 32,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {},
+      "_key": "!scenes.notes!dFR3YqVoDCFVaUgu.bg00OLT4dsyXUqge"
+    },
+    {
+      "_id": "5XIDqLSe6xOJQig7",
+      "entryId": null,
+      "pageId": null,
+      "x": 1500,
+      "y": 250,
+      "texture": {
+        "src": "icons/svg/book.svg"
+      },
+      "iconSize": 40,
+      "text": "5 · Trolls modificados",
+      "fontSize": 32,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {},
+      "_key": "!scenes.notes!dFR3YqVoDCFVaUgu.5XIDqLSe6xOJQig7"
+    },
+    {
+      "_id": "DCCWVce6DqXUl0gi",
+      "entryId": null,
+      "pageId": null,
+      "x": 800,
+      "y": 1750,
+      "texture": {
+        "src": "icons/svg/book.svg"
+      },
+      "iconSize": 40,
+      "text": "6 · Sala dos guardiões",
+      "fontSize": 32,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {},
+      "_key": "!scenes.notes!dFR3YqVoDCFVaUgu.DCCWVce6DqXUl0gi"
+    },
+    {
+      "_id": "1UrVoCpIyOOGqukP",
+      "entryId": null,
+      "pageId": null,
+      "x": 350,
+      "y": 1750,
+      "texture": {
+        "src": "icons/svg/book.svg"
+      },
+      "iconSize": 40,
+      "text": "7 · Enigma do sol e da lua",
+      "fontSize": 32,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {},
+      "_key": "!scenes.notes!dFR3YqVoDCFVaUgu.1UrVoCpIyOOGqukP"
+    },
+    {
+      "_id": "lauUDckNijGI9t0D",
+      "entryId": null,
+      "pageId": null,
+      "x": 300,
+      "y": 675,
+      "texture": {
+        "src": "icons/svg/book.svg"
+      },
+      "iconSize": 40,
+      "text": "8 · O terço final",
+      "fontSize": 32,
+      "textAnchor": 1,
+      "textColor": "#ffffff",
+      "global": false,
+      "flags": {},
+      "_key": "!scenes.notes!dFR3YqVoDCFVaUgu.lauUDckNijGI9t0D"
+    }
+  ],
+  "flags": {
+    "world": {
+      "cdr": "a2"
+    },
+    "giriarpg-coracao-de-rubi": {
+      "ato": "patamar1",
+      "antigo": "patamar1-cenas",
+      "assinatura": "4c456047",
+      "assinaturas": [
+        "4c456047"
+      ]
+    }
+  },
+  "_id": "dFR3YqVoDCFVaUgu",
+  "folder": "GX5v9GPsGR3LV0DB",
+  "sort": 100000,
+  "_key": "!scenes!dFR3YqVoDCFVaUgu",
+  "_stats": {
+    "coreVersion": "14.366",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.4",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  }
+}

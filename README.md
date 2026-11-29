@@ -36,6 +36,8 @@ Baixe o `module.zip` da [última versão](https://github.com/CaueCunha/giriarpg-
 - **Um documento:** arraste-o do compêndio para a barra lateral (ou para a cena, no caso de ameaças).
 - **Uma aventura inteira:** use **Puxar do compêndio**. Ele fica no botão **Coração de Rubi**, no topo da aba de Compêndios, em **Configurações › T20 Giria - Coração de Rubi (Campanha)** e na macro **CdR · Puxar do compêndio**. Marque as aventuras e ele cria só o que falta, nas pastas do compêndio (Patamar › aventura) e com os mesmos IDs, para os links dos diários e as macros funcionarem. O que já está no mundo nunca é substituído.
 
+- **Uma cena (mapa):** o compêndio **Cenas** traz os mapas prontos, com grade de 1,5 m, paredes, portas, luzes e uma nota por área. Clique com o botão direito na cena e escolha **Importar**. Os tokens ficam por sua conta: puxe a aventura e arraste as ameaças. O Puxar, o Atualizar e o Limpar não mexem em cenas.
+
 As macros da campanha procuram as ameaças, as tabelas e os diários **no mundo**, pelas marcas que os geradores sempre usaram. Por isso, puxe a aventura antes de usar as macros dela. Se faltar alguma coisa, a macro avisa.
 
 ### Limpar do mundo
@@ -135,6 +137,7 @@ npm test
 
 Os testes rodam num **Foundry v14 simulado**, sem servidor (veja [`tools/sim/README.md`](tools/sim/README.md)). A simulação usa os modelos de dados reais do Tormenta20, então cada documento é validado e limpo como o Foundry faria. Um campo que o Foundry descartaria em silêncio faz o teste falhar. Os testes cobrem:
 
+- **Cenas:** cada cena tem o mapa nos assets do módulo, tamanho múltiplo da grade, paredes, luzes e notas dentro do mapa e pelo menos uma porta. As cenas vêm prontas de `src/cenas/<gerador>/*.json` (não passam pelos geradores) e entram no compêndio Cenas, na pasta da aventura.
 - **Macros:** todas são executadas numa cena da aventura, em combate, com um PJ selecionado e um NPC como alvo. Cada uma roda com os valores padrão, com cada opção do primeiro menu do diálogo e com 6 rodadas de escolhas sorteadas. Depois de cada execução o combate avança turnos e um PJ sofre dano, para disparar os ganchos das automações. Falham exceções, `console.error`, documentos inválidos, campos descartados, links quebrados e rolagens não avaliadas.
 - **Automações:** a Mamãe Glop põe um glop no combate a cada par; o Troll Rubi recupera 15 PV no turno dele com o aviso do ácido; a Lonien cura 4d8+4 ao cair a 0 PV e não cura de novo na mesma cena.
 - **Geradores:** cada patamar roda limpo num mundo vazio, e rodar de novo substitui em vez de duplicar.

@@ -65,7 +65,8 @@ export const PACKS = [
 	{ nome: "itens", documento: "Item", rotulo: "Itens", colecao: "items", antigo: "itens", filtro: (d) => d.type !== "poder" },
 	{ nome: "diarios", documento: "JournalEntry", rotulo: "Diários", colecao: "journal", antigo: "diarios" },
 	{ nome: "tabelas", documento: "RollTable", rotulo: "Tabelas", colecao: "tables", antigo: "tabelas" },
-	{ nome: "macros", documento: "Macro", rotulo: "Macros", colecao: "macros", antigo: "macros" }
+	{ nome: "macros", documento: "Macro", rotulo: "Macros", colecao: "macros", antigo: "macros" },
+	{ nome: "cenas", documento: "Scene", rotulo: "Cenas", colecao: "scenes", antigo: "cenas" }
 ];
 
 /** Valores que sobrevivem a uma atualização (a mesa muda; a atualização copia do documento antigo). */
