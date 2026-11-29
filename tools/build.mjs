@@ -15,11 +15,15 @@ import { criarMundo } from "./sim/mundo.mjs";
 import { ATOS, PACKS, MODULO } from "./conteudo.mjs";
 import { assinatura, TOKEN_PADRAO } from "../scripts/assinatura.mjs";
 import { ligarAoSistema, indiceSistema, indiceGiria, resolverGiria } from "./ligar-sistema.mjs";
-import { RAIZ, GERADORES, FONTE_PACKS, HISTORICO } from "./caminhos.mjs";
+import { RAIZ, GERADORES, FONTE_PACKS, HISTORICO, CENAS } from "./caminhos.mjs";
 import { deepClone } from "./sim/utils.mjs";
 
 const COLECAO = { Actor: "actors", Item: "items", JournalEntry: "journal", RollTable: "tables", Macro: "macros", Folder: "folders" };
-const EMBUTIDOS = { Actor: { items: "Item", effects: "ActiveEffect" }, Item: { effects: "ActiveEffect" }, JournalEntry: { pages: "JournalEntryPage" }, RollTable: { results: "TableResult" } };
+const EMBUTIDOS = { Actor: { items: "Item", effects: "ActiveEffect" }, Item: { effects: "ActiveEffect" }, JournalEntry: { pages: "JournalEntryPage" }, RollTable: { results: "TableResult" }, Scene: { levels: "Level", walls: "Wall", lights: "AmbientLight", notes: "Note" } };
+/** Cenas não saem dos geradores: vêm prontas de src/cenas/<gerador>/*.json (mapa, paredes, luzes e notas). */
+const COLECAO_ESCRITA = { ...COLECAO, Scene: "scenes" };
+/** Documentos embutidos sem _stats no modelo de dados. */
+const SEM_STATS = new Set(["Level", "Wall", "AmbientLight", "Note"]);
 
 const lerGerador = (nome) => fs.readFileSync(path.join(GERADORES, `${nome}.js`), "utf8");
 
@@ -106,6 +110,34 @@ export function estabilizarIds(docs) {
 	return JSON.parse(json);
 }
 
+/**
+ * Põe as cenas prontas de src/cenas/<gerador>/*.json no ato, numa pasta de cenas com o nome da pasta da aventura
+ * (a pasta raiz que o gerador criou com a mesma marca). IDs estáveis pelo gerador e pelo nome do arquivo.
+ * @returns {number} quantas cenas entraram
+ */
+export function adicionarCenas(ato, docs) {
+	let n = 0;
+	for (const g of ato.geradores) {
+		const dir = path.join(CENAS, g);
+		if (!fs.existsSync(dir)) continue;
+		for (const arq of fs.readdirSync(dir).filter((f) => f.endsWith(".json")).sort()) {
+			const cena = JSON.parse(fs.readFileSync(path.join(dir, arq), "utf8"));
+			const marca = cena.flags?.world?.cdr;
+			if (!marca) throw new Error(`Cena ${g}/${arq} sem a marca flags.world.cdr`);
+			const idPasta = idEstavel(`${MODULO}|cenas|pasta|${g}`);
+			docs.Folder ??= [];
+			if (!docs.Folder.some((f) => f._id === idPasta)) {
+				const base = docs.Folder.find((f) => !f.folder && f.flags?.world?.cdr === marca);
+				docs.Folder.push({ _id: idPasta, name: base?.name ?? g, type: "Scene", folder: null, sorting: "a", sort: 0, color: base?.color ?? null, description: "", flags: { world: { cdr: marca } } });
+			}
+			docs.Scene ??= [];
+			docs.Scene.push({ ...cena, _id: idEstavel(`${MODULO}|cena|${g}|${arq}`), folder: idPasta, sort: (n + 1) * 100000 });
+			n++;
+		}
+	}
+	return n;
+}
+
 /* ------------------------------------------------------------------------ */
 /* 3. Escrita das fontes                                                     */
 /* ------------------------------------------------------------------------ */
@@ -124,10 +156,10 @@ const STATS = (versaoSistema, origem) => ({
 
 function comChaves(doc, tipo, colecaoPai, idsPai, versao) {
 	const out = deepClone(doc);
-	const colecao = colecaoPai ?? COLECAO[tipo];
+	const colecao = colecaoPai ?? COLECAO_ESCRITA[tipo];
 	const ids = [...idsPai, out._id];
 	out._key = `!${colecao}!${ids.join(".")}`;
-	out._stats = STATS(versao, doc._stats?.compendiumSource);
+	if (!SEM_STATS.has(tipo)) out._stats = STATS(versao, doc._stats?.compendiumSource);
 	for (const [campo, sub] of Object.entries(EMBUTIDOS[tipo] ?? {})) {
 		out[campo] = (out[campo] ?? []).map((e) => comChaves(e, sub, `${colecao}.${campo}`, ids, versao));
 	}
@@ -292,12 +324,15 @@ async function main() {
 		for (const a of docs.Actor ?? []) if (a.type === "npc") a.prototypeToken = { ...(a.prototypeToken ?? {}), ...structuredClone(TOKEN_PADRAO) };
 		resolverGiria(docs, listaGiria);
 		const ligacoes = ligarAoSistema(docs, indice, ato.id, giria, giriaDocs);
-		porAto.push({ ato, docs: estabilizarIds(docs) });
+		const estaveis = estabilizarIds(docs);
+		const cenas = adicionarCenas(ato, estaveis);
+		porAto.push({ ato, docs: estaveis });
 		linhas.push(`## ${ato.rotulo}`, "");
 		for (const p of PACKS) {
 			const n = (docs[p.documento] ?? []).filter(p.filtro ?? (() => true)).length;
 			if (n) linhas.push(`- ${p.rotulo}: ${n} documento(s)`);
 		}
+		if (cenas) console.log(`  ${cenas} cena(s) de src/cenas`);
 		linhas.push("", `### Ligações com o sistema e o Giria T20 (${ligacoes.length})`, "", "| Dono | Item | Tipo | O que foi feito |", "|---|---|---|---|");
 		for (const l of ligacoes) linhas.push(`| ${l.dono} | ${l.item} | ${l.tipo} | ${l.acao} |`);
 		const avisos = relatorio.filter((r) => r.tipo !== "descartado");

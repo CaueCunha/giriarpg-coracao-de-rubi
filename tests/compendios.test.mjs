@@ -19,12 +19,12 @@ const TODOS = ATOS.map((a) => a.id);
 
 const m = manifesto();
 const packs = m.packs.map((p) => ({ ...p, ...lerPackFonte(path.join(FONTE_PACKS, p.name)) }));
-const COLECAO = { Actor: "actors", Item: "items", JournalEntry: "journal", RollTable: "tables", Macro: "macros" };
+const COLECAO = { Actor: "actors", Item: "items", JournalEntry: "journal", RollTable: "tables", Macro: "macros", Scene: "scenes" };
 
 /** Visita os documentos embutidos com a chave que o foundryvtt-cli espera. */
 function* embutidos(doc, prefixo) {
-	for (const [campo, nome] of [["items", "items"], ["effects", "effects"], ["pages", "pages"], ["results", "results"]]) {
-		for (const e of doc[campo] ?? []) {
+	for (const [campo, nome] of [["items", "items"], ["effects", "effects"], ["pages", "pages"], ["results", "results"], ["levels", "levels"], ["walls", "walls"], ["lights", "lights"], ["notes", "notes"]]) {
+		for (const e of Array.isArray(doc[campo]) ? doc[campo] : []) {
 			yield { e, chave: `!${prefixo}.${nome}!` };
 			yield* embutidos(e, `${prefixo}.${nome}`);
 		}
@@ -58,7 +58,7 @@ test("module.json descreve os compêndios por tipo, com pastas por ato", () => {
 	assert.equal(m.id, MODULO);
 	assert.deepEqual(Object.keys(m.flags[MODULO].atos).sort(), [...TODOS].sort());
 	const nomes = m.packs.map((p) => p.name);
-	assert.deepEqual(nomes, ["ameacas", "poderes", "itens", "diarios", "tabelas", "macros"]);
+	assert.deepEqual(nomes, ["ameacas", "poderes", "itens", "diarios", "tabelas", "macros", "cenas"]);
 	assert.deepEqual(m.packFolders.flatMap((f) => f.packs ?? []).sort(), [...nomes].sort(), "packFolders deve conter todos os compêndios");
 	for (const p of m.packs) assert.equal(p.path, `packs/${p.name}`);
 	for (const f of [...m.esmodules, ...m.styles, ...m.languages.map((l) => l.path)]) assert.ok(fs.existsSync(f), `${f} não existe`);
@@ -112,7 +112,8 @@ test("todo documento passa pelos modelos de dados sem perder campos", async () =
 	await mundo.game.modules.get(MODULO).api.puxar({ atos: TODOS });
 	await mundo.aguardarOcioso();
 	assert.deepEqual(problemas(mundo, { avisos: true }), []);
-	for (const p of packs) {
+	// cenas não passam pelo Puxar: o Mestre importa direto do compêndio
+	for (const p of packs.filter((x) => x.type !== "Scene")) {
 		const col = mundo.game[COLECAO[p.type] === "journal" ? "journal" : COLECAO[p.type]];
 		for (const d of p.docs) assert.ok(col.get(d._id), `${d.name} (${p.name}) não chegou ao mundo`);
 	}
@@ -214,5 +215,27 @@ test("pasta com o nome antigo (0.9.1) é renomeada, sem criar outra", async () =
 		assert.equal(g.folders.filter((f) => f.type === "Compendium").length, 1);
 	} finally {
 		mundo.encerrar();
+	}
+});
+
+test("cenas: mapa no módulo, paredes dentro do mapa e portas", () => {
+	const cenas = packs.find((p) => p.name === "cenas");
+	assert.ok(cenas?.docs.length, "compêndio de cenas vazio");
+	for (const c of cenas.docs) {
+		assert.ok(c.levels?.length, `${c.name}: sem nível com o mapa`);
+		for (const n of c.levels) {
+			const src = n.background?.src ?? "";
+			assert.match(src, new RegExp(`^modules/${MODULO}/assets/`), `${c.name}: mapa fora dos assets do módulo`);
+			assert.ok(fs.existsSync(src.replace(`modules/${MODULO}/`, "")), `${c.name}: ${src} não existe`);
+		}
+		assert.equal(c.width % c.grid.size, 0, `${c.name}: largura fora da grade`);
+		assert.equal(c.height % c.grid.size, 0, `${c.name}: altura fora da grade`);
+		assert.equal(c.grid.distance, 1.5);
+		for (const w of c.walls) {
+			assert.equal(w.c.length, 4);
+			assert.ok(w.c.every((v, i) => v >= 0 && v <= (i % 2 ? c.height : c.width)), `${c.name}: parede fora do mapa ${w.c}`);
+		}
+		assert.ok(c.walls.some((w) => w.door === 1), `${c.name}: sem portas`);
+		for (const o of [...c.lights, ...c.notes]) assert.ok(o.x >= 0 && o.x <= c.width && o.y >= 0 && o.y <= c.height, `${c.name}: luz ou nota fora do mapa`);
 	}
 });

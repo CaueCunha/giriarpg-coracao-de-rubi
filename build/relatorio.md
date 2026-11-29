@@ -372,4 +372,5 @@
 - `diarios` (Diários): 21 documento(s), 10 pasta(s)
 - `tabelas` (Tabelas): 4 documento(s), 7 pasta(s)
 - `macros` (Macros): 17 documento(s), 12 pasta(s)
+- `cenas` (Cenas): 1 documento(s), 2 pasta(s)
 

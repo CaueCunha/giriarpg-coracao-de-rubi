@@ -54,6 +54,8 @@ export function atos() {
 export async function catalogo() {
 	const out = [];
 	for (const pack of packs()) {
+		// cenas não passam pelo Puxar/Atualizar/Limpar: o Mestre importa direto do compêndio Cenas
+		if (!TIPOS.includes(pack.documentName)) continue;
 		const indice = await pack.getIndex({ fields: CAMPOS_INDICE });
 		const pasta = (id) => pack.folders?.get?.(id);
 		for (const e of indice) {
