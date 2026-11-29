@@ -1,0 +1,343 @@
+{
+  "name": "A2 · Anotações de Tallaka",
+  "folder": "MOPvvk5arOC4lVkr",
+  "flags": {
+    "world": {
+      "cdr": "a2",
+      "cdrRole": "anotacoesTallaka"
+    },
+    "giriarpg-coracao-de-rubi": {
+      "ato": "patamar1",
+      "antigo": "patamar1-diarios",
+      "assinatura": "9ad07404",
+      "assinaturas": [
+        "cd1106fc",
+        "9ad07404"
+      ]
+    }
+  },
+  "_id": "mPDKxzmsVnuLp3Gb",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14.366",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.4",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "categories": [],
+  "pages": [
+    {
+      "name": "O laboratório escondido",
+      "type": "image",
+      "sort": 100,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "src": "modules/giriarpg-coracao-de-rubi/assets/aventura2/anotacoes/01-o-laboratorio-escondido.webp",
+      "image": {
+        "caption": "Já faz semanas que me estabeleci neste laboratório, com uma boa quantidade de aço-rubi. Minha primeira medida foi defensiva: a criação de construtos que ataquem qualquer intruso. Agora, poderei estudar o aço-rubi."
+      },
+      "_id": "sXAO09UFKVuIIsdx",
+      "system": {},
+      "text": {
+        "content": "",
+        "markdown": "",
+        "format": 1
+      },
+      "video": {},
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.366",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.4",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!mPDKxzmsVnuLp3Gb.sXAO09UFKVuIIsdx"
+    },
+    {
+      "name": "A guerra contra os finntroll",
+      "type": "image",
+      "sort": 200,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "src": "modules/giriarpg-coracao-de-rubi/assets/aventura2/anotacoes/02-a-guerra-contra-os-finntroll.webp",
+      "image": {
+        "caption": "Há séculos lutamos contra os malditos finntroll. Nossos soldados são bravos, mas os trolls nobres são ardilosos. Fazem experimentos bioarcanos, que transformam criaturas do subterrâneo em armas de guerra. A vitória é improvável. A menos que façamos nossos próprios experimentos..."
+      },
+      "_id": "YhFCpqvtgeYOr7Sl",
+      "system": {},
+      "text": {
+        "content": "",
+        "markdown": "",
+        "format": 1
+      },
+      "video": {},
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.366",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.4",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!mPDKxzmsVnuLp3Gb.YhFCpqvtgeYOr7Sl"
+    },
+    {
+      "name": "O segredo do aço-rubi",
+      "type": "image",
+      "sort": 300,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "src": "modules/giriarpg-coracao-de-rubi/assets/aventura2/anotacoes/03-o-segredo-do-aco-rubi.webp",
+      "image": {
+        "caption": "O aço-rubi é o material mais fantástico de Arton. Mais duro que diamante, mais resistente que adamante, armas forjadas por ele cortam qualquer coisa. Muitas outras raças querem entender como conseguimos o aço-rubi, mas continuaremos em silêncio sobre isso. O aço-rubi é uma das grandes vantagens dos anões e continuará sendo. Ainda há aspectos do material que nós mesmos não entendemos, mas há cada vez mais anões empenhados em estudá-lo."
+      },
+      "_id": "bdbIjmJ1iDyiqT4a",
+      "system": {},
+      "text": {
+        "content": "",
+        "markdown": "",
+        "format": 1
+      },
+      "video": {},
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.366",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.4",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!mPDKxzmsVnuLp3Gb.bdbIjmJ1iDyiqT4a"
+    },
+    {
+      "name": "Armas e armaduras contra os trolls",
+      "type": "image",
+      "sort": 400,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "src": "modules/giriarpg-coracao-de-rubi/assets/aventura2/anotacoes/04-armas-e-armaduras.webp",
+      "image": {
+        "caption": "Descobri aspectos incríveis do aço-rubi, que aumentam a eficácia de armas e armaduras. Será uma boa ajuda contra os trolls e os outros monstros usados pelos finntroll."
+      },
+      "_id": "Fap0bnBb7SK1f2pp",
+      "system": {},
+      "text": {
+        "content": "",
+        "markdown": "",
+        "format": 1
+      },
+      "video": {},
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.366",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.4",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!mPDKxzmsVnuLp3Gb.Fap0bnBb7SK1f2pp"
+    },
+    {
+      "name": "Construtos de aço-rubi",
+      "type": "image",
+      "sort": 500,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "src": "modules/giriarpg-coracao-de-rubi/assets/aventura2/anotacoes/05-construtos-de-aco-rubi.webp",
+      "image": {
+        "caption": "Por que me preocupar com armas e armaduras? Se usar o aço-rubi em meus construtos, posso deixá-los ainda mais poderosos e, assim, poupar a vida de incontáveis anões!"
+      },
+      "_id": "SIMaCLkB4DUvqeUJ",
+      "system": {},
+      "text": {
+        "content": "",
+        "markdown": "",
+        "format": 1
+      },
+      "video": {},
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.366",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.4",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!mPDKxzmsVnuLp3Gb.SIMaCLkB4DUvqeUJ"
+    },
+    {
+      "name": "Convencer os militares",
+      "type": "image",
+      "sort": 600,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "src": "modules/giriarpg-coracao-de-rubi/assets/aventura2/anotacoes/06-convencer-os-militares.webp",
+      "image": {
+        "caption": "Acho que vou conseguir convencer os militares a me escutarem. Alguns ainda viram o nariz para meus construtos, acham que não são tão confiáveis quanto um soldado... Mas estamos em guerra e temos que fazer o que for preciso para vencer. K confirmou que os construtos estão melhorando nos testes de lógica, o que é bom, pois me ajudará convencer os outros de que eles não se virarão contra os nossos."
+      },
+      "_id": "0R1lIe1cIX30k9Q5",
+      "system": {},
+      "text": {
+        "content": "",
+        "markdown": "",
+        "format": 1
+      },
+      "video": {},
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.366",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.4",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!mPDKxzmsVnuLp3Gb.0R1lIe1cIX30k9Q5"
+    },
+    {
+      "name": "Os novos espécimes",
+      "type": "image",
+      "sort": 700,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "src": "modules/giriarpg-coracao-de-rubi/assets/aventura2/anotacoes/07-os-novos-especimes.webp",
+      "image": {
+        "caption": "Meus novos espécimes de estudo chegaram! São trolls da superfície, mas ainda assim estou empolgada, sinto que estou prestes a descobrir algo fantástico! K está preocupado com a minha saúde, mas ele é um golem, não entende que anões são resistentes. Vou usar o espaço do andar de baixo para fazer esses novos experimentos. Nunca fui tão longe, mas tenho esperanças de que conseguirei bons resultados."
+      },
+      "_id": "BfFYGG79pYFjM9ae",
+      "system": {},
+      "text": {
+        "content": "",
+        "markdown": "",
+        "format": 1
+      },
+      "video": {},
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.366",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.4",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!mPDKxzmsVnuLp3Gb.BfFYGG79pYFjM9ae"
+    },
+    {
+      "name": "K ferido",
+      "type": "image",
+      "sort": 800,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "src": "modules/giriarpg-coracao-de-rubi/assets/aventura2/anotacoes/08-k-ferido.webp",
+      "image": {
+        "caption": "Hoje, K foi ferido por um dos espécimes. Ele insiste que não precisa de descanso, mas não vou forçar sua energia. Vou deixá-lo na salinha de descanso, se recuperando, enquanto sigo com os experimentos. Não sei qual foi a última vez que dormi, mas Doherimm cobra resultados e não quero dar chance para os finntroll causarem mais destruição."
+      },
+      "_id": "FtsbMRcLwTelJ0hl",
+      "system": {},
+      "text": {
+        "content": "",
+        "markdown": "",
+        "format": 1
+      },
+      "video": {},
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.366",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.4",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!mPDKxzmsVnuLp3Gb.FtsbMRcLwTelJ0hl"
+    }
+  ],
+  "_key": "!journal!mPDKxzmsVnuLp3Gb"
+}

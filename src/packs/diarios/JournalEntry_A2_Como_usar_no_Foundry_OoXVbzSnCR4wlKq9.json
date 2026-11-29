@@ -9,9 +9,10 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar1",
       "antigo": "patamar1-diarios",
-      "assinatura": "b71b7086",
+      "assinatura": "16e0e404",
       "assinaturas": [
-        "b71b7086"
+        "b71b7086",
+        "16e0e404"
       ]
     }
   },
@@ -194,7 +195,7 @@
         "level": 1
       },
       "text": {
-        "content": "<ul>\n<li><strong>Bônus opcionais</strong> (Golpe Covarde, elemento da Zhura, injeção, flecha de aço-rubi): Shift+clique no ataque e marque na janela.</li>\n<li><strong>Condições</strong> (Atordoado, Sangrando, Vulnerável, Pasmo): depois do ataque, selecione o token de quem falhou na resistência e clique no efeito do cartão do chat.</li>\n<li><strong>Atordoado (1 rodada)</strong> some sozinho no início do turno seguinte. Sangrando e Vulnerável usam a condição padrão do sistema, que dura a cena.</li>\n<li><strong>Diário Roteiro de Encontros</strong>: uma página por andar, com os links das fichas (arraste direto para a cena).</li>\n<li><strong>Documentos para os jogadores</strong>: bilhete de Zhura, lembrete do anão e os diários de Tallaka, prontos para \"Mostrar aos jogadores\".</li>\n</ul>",
+        "content": "<ul>\n<li><strong>Bônus opcionais</strong> (Golpe Covarde, elemento da Zhura, injeção, flecha de aço-rubi): Shift+clique no ataque e marque na janela.</li>\n<li><strong>Condições</strong> (Atordoado, Sangrando, Vulnerável, Pasmo): depois do ataque, selecione o token de quem falhou na resistência e clique no efeito do cartão do chat.</li>\n<li><strong>Atordoado (1 rodada)</strong> some sozinho no início do turno seguinte. Sangrando e Vulnerável usam a condição padrão do sistema, que dura a cena.</li>\n<li><strong>Diário Roteiro de Encontros</strong>: uma página por andar, com os links das fichas (arraste direto para a cena).</li>\n<li><strong>Documentos para os jogadores</strong>: bilhete de Zhura, lembrete do anão e os diários de Tallaka, prontos para \"Mostrar aos jogadores\".</li>\n<li><strong>Anotações de Tallaka</strong>: os pergaminhos do laboratório do andar 3 ilustrados, uma página por anotação, em ordem. Abra a página e use <strong>Mostrar aos jogadores</strong> para mostrar só ela.</li>\n</ul>",
         "format": 1,
         "markdown": ""
       },
