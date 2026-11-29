@@ -5,7 +5,7 @@
 - Ameaças e NPCs: 35 documento(s)
 - Poderes: 4 documento(s)
 - Itens: 19 documento(s)
-- Diários: 9 documento(s)
+- Diários: 10 documento(s)
 - Tabelas: 1 documento(s)
 - Macros: 3 documento(s)
 
@@ -369,7 +369,7 @@
 - `ameacas` (Ameaças e NPCs): 105 documento(s), 22 pasta(s)
 - `poderes` (Poderes): 12 documento(s), 12 pasta(s)
 - `itens` (Itens): 56 documento(s), 10 pasta(s)
-- `diarios` (Diários): 21 documento(s), 10 pasta(s)
+- `diarios` (Diários): 22 documento(s), 10 pasta(s)
 - `tabelas` (Tabelas): 4 documento(s), 7 pasta(s)
 - `macros` (Macros): 17 documento(s), 12 pasta(s)
 - `cenas` (Cenas): 1 documento(s), 2 pasta(s)
