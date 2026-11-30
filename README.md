@@ -18,7 +18,7 @@ Requisitos: **Foundry VTT v14** e o sistema **Tormenta20** (Vizael) **1.6.x**. R
 2. Em **URL do Manifesto**, cole o link abaixo e clique em **Instalar**:
 
    ```
-   https://github.com/CaueCunha/giriarpg-coracao-de-rubi/releases/latest/download/module.json
+   https://github.com/CaueCunha/t20-giria-coracao-de-rubi-campanha/releases/latest/download/module.json
    ```
 
 3. Entre no mundo da campanha e ative o módulo em **Configurações do Jogo › Gerenciar Módulos**.
@@ -27,7 +27,7 @@ Quando sair uma versão nova, o botão **Atualizar** do Foundry baixa a nova ver
 
 ### Instalação manual
 
-Baixe o `module.zip` da [última versão](https://github.com/CaueCunha/giriarpg-coracao-de-rubi/releases/latest). Descompacte-o em `Data/modules/giriarpg-coracao-de-rubi/`, de modo que o `module.json` fique direto nessa pasta, e reinicie o Foundry.
+Baixe o `module.zip` da [última versão](https://github.com/CaueCunha/t20-giria-coracao-de-rubi-campanha/releases/latest). Descompacte-o em `Data/modules/giriarpg-coracao-de-rubi/`, de modo que o `module.json` fique direto nessa pasta, e reinicie o Foundry.
 
 ## Usando na mesa
 
