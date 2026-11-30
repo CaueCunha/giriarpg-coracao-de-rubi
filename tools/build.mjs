@@ -264,7 +264,7 @@ export function escreverFontes(packs, versaoSistema) {
 export function escreverManifesto(packs) {
 	const pkg = JSON.parse(fs.readFileSync(path.join(RAIZ, "package.json"), "utf8"));
 	const versao = pkg.version;
-	const repo = "https://github.com/CaueCunha/giriarpg-coracao-de-rubi";
+	const repo = "https://github.com/CaueCunha/t20-giria-coracao-de-rubi-campanha";
 	const manifesto = {
 		id: MODULO,
 		title: "T20 Giria - Coração de Rubi (Campanha)",
